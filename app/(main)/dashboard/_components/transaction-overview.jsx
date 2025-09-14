@@ -49,6 +49,7 @@ export function DashboardOverview({ accounts, transactions }) {
 
   // Calculate expense breakdown for current month
   const currentDate = new Date();
+  console.log("account transactions ",accountTransactions);
   const currentMonthExpenses = accountTransactions.filter((t) => {
     const transactionDate = new Date(t.date);
     return (
